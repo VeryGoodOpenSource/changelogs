@@ -27,4 +27,5 @@ subdir
 talkstream
 tostring
 unicoder
+unicoderbot
 verygoodopensource
